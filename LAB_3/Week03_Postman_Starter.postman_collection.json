@@ -1,0 +1,136 @@
+{
+  "info": {
+    "name": "Week03 REST API Starter",
+    "description": "Beginner microservices lab. Uses JSONPlaceholder mock API; writes are simulated and not persistent.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01 GET all posts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/posts",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "posts"
+          ]
+        },
+        "description": "Practice request for HTTP and JSON basics; simulated API only."
+      },
+      "response": []
+    },
+    {
+      "name": "02 GET post 1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/posts/1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "posts",
+            "1"
+          ]
+        },
+        "description": "Practice request for HTTP and JSON basics; simulated API only."
+      },
+      "response": []
+    },
+    {
+      "name": "03 POST create post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/posts",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "posts"
+          ]
+        },
+        "description": "Practice request for HTTP and JSON basics; simulated API only.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Campus food order\",\n  \"body\": \"Student orders chicken rice\",\n  \"userId\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "04 GET missing post (404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/posts/999999",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "posts",
+            "999999"
+          ]
+        },
+        "description": "Practice request for HTTP and JSON basics; simulated API only."
+      },
+      "response": []
+    },
+    {
+      "name": "05 PATCH post 1 (optional)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/posts/1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "posts",
+            "1"
+          ]
+        },
+        "description": "Practice request for HTTP and JSON basics; simulated API only.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Updated order title\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "https://jsonplaceholder.typicode.com"
+    }
+  ]
+}

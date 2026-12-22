@@ -1,0 +1,257 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram id="lab02" name="Page-1">
+    <mxGraphModel dx="1724" dy="906" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=22;fontColor=#0F172A;fontStyle=1;" value="Lab 02 · University Food Ordering — Architecture Template" vertex="1">
+          <mxGeometry height="36" width="1100" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=14;fontColor=#64748B;" value="ชื่อกลุ่ม / Student ID: _&lt;span id=&quot;docs-internal-guid-a90dea90-7fff-36a5-0e99-fe3ce44743bd&quot;&gt;&lt;span style=&quot;font-size: 11pt; font-family: Sarabun, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-variant: normal; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;มงคล ผสมทรัพย์ &lt;/span&gt;&lt;/span&gt;&lt;span id=&quot;docs-internal-guid-56f43c21-7fff-64ca-a8a5-82c09f2a119a&quot;&gt;&lt;span style=&quot;font-size: 11pt; font-family: Sarabun, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-variant: normal; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;67160232&lt;/span&gt;&lt;/span&gt;___   (ส่งไฟล์ .drawio และ PDF)" vertex="1">
+          <mxGeometry height="26" width="1100" x="40" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=16;fontColor=#64748B;arcSize=3;" value="Actors" vertex="1">
+          <mxGeometry height="520" width="190" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=16;fontColor=#64748B;arcSize=3;" value="Client Applications" vertex="1">
+          <mxGeometry height="520" width="200" x="240" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#64748B;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=16;fontColor=#64748B;arcSize=3;" value="System Boundary — University Food Ordering System" vertex="1">
+          <mxGeometry height="760" width="900" x="470" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=14;fontColor=#64748B;arcSize=3;" value="External Systems" vertex="1">
+          <mxGeometry height="520" width="180" x="1400" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#64748B;fillColor=#F1F5F9;fontSize=14;fontStyle=1;fontColor=#0F172A;" value="Student" vertex="1">
+          <mxGeometry height="90" width="50" x="95" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#64748B;fillColor=#F1F5F9;fontSize=14;fontStyle=1;fontColor=#0F172A;" value="Restaurant&lt;br&gt;Owner" vertex="1">
+          <mxGeometry height="90" width="50" x="95" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#64748B;fillColor=#F1F5F9;fontSize=14;fontStyle=1;fontColor=#0F172A;" value="University&lt;br&gt;Administrator" vertex="1">
+          <mxGeometry height="90" width="50" x="95" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2;fontSize=14;fontColor=#64748B;dashed=1;" value="Student&lt;br&gt;Student Web/Mobile App" vertex="1">
+          <mxGeometry height="70" width="180" x="250" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2;fontSize=14;fontColor=#64748B;dashed=1;" value="Restaurant Owner&lt;br&gt;Restaurant Management App" vertex="1">
+          <mxGeometry height="70" width="180" x="250" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2;fontSize=14;fontColor=#64748B;dashed=1;" value="University Administrator&lt;br&gt;Admin Dashboard" vertex="1">
+          <mxGeometry height="70" width="180" x="245" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#0F172A;" value="Payment Provider&lt;br&gt;(External System)" vertex="1">
+          <mxGeometry height="120" width="170" x="1405" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;arcSize=15;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=14;fontColor=#64748B;" value="(ตัวเลือก) Entry Point / Gateway ? — ตัดสินใจเองว่าจำเป็นหรือไม่&lt;br&gt;&lt;code dir=&quot;ltr&quot;&gt;ไม่มี Gateway — Client เรียก Service โดยตรง&lt;/code&gt; ก็ได้ ไม่จำเป็นต้องสร้าง Gateway เพิ่มเพียงเพื่อเติมช่อง" vertex="1">
+          <mxGeometry height="60" width="810" x="510" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=15;fontStyle=1;fontColor=#64748B;dashed=1;" value="&lt;strong&gt;Menu Service&lt;/strong&gt;&amp;nbsp;&lt;div&gt;ให้บริการดูเมนูและราคา&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="210" x="510" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=13;fontColor=#64748B;dashed=1;" value="&lt;code dir=&quot;ltr&quot;&gt;Menus&lt;/code&gt;" vertex="1">
+          <mxGeometry height="64" width="150" x="540" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=15;fontStyle=1;fontColor=#64748B;dashed=1;" value="&lt;strong&gt;Order Service&lt;/strong&gt;&amp;nbsp;&lt;div&gt;สร้างและจัดการคำสั่งซื้อ สรุปรายการ&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="210" x="810" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=13;fontColor=#64748B;dashed=1;" value="&lt;code dir=&quot;ltr&quot;&gt;Orders&lt;/code&gt;" vertex="1">
+          <mxGeometry height="64" width="150" x="840" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=15;fontStyle=1;fontColor=#64748B;dashed=1;" value="&lt;strong&gt;Payment Service&lt;/strong&gt;&amp;nbsp;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(100, 116, 139), rgb(126, 140, 159));&quot;&gt;ดำเนินการชำระเงิน&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="210" x="1110" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=13;fontColor=#64748B;dashed=1;" value="&lt;code dir=&quot;ltr&quot;&gt;Payments&lt;/code&gt;" vertex="1">
+          <mxGeometry height="64" width="150" x="1135" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=15;fontStyle=1;fontColor=#64748B;dashed=1;" value="&lt;strong&gt;Tracking Service&lt;/strong&gt;&amp;nbsp;&lt;div&gt;แสดงสถานะคำสั่งซื้อ&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="210" x="510" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=13;fontColor=#64748B;dashed=1;" value="Owned Data ?" vertex="1">
+          <mxGeometry height="64" width="150" x="540" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=15;fontStyle=1;fontColor=#64748B;dashed=1;" value="&lt;strong&gt;Store Management Service&lt;/strong&gt;&amp;nbsp;&lt;div&gt;จัดการข้อมูลร้าน&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="210" x="810" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=13;fontColor=#64748B;dashed=1;" value="Owned Data ?" vertex="1">
+          <mxGeometry height="64" width="150" x="840" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#64748B;arcSize=3;" value="Legend (คำอธิบายสัญลักษณ์)" vertex="1">
+          <mxGeometry height="250" width="400" x="30" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" parent="1" style="text;html=1;" value="" vertex="1">
+          <mxGeometry height="1" width="50" x="50" y="692" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" parent="1" style="text;html=1;" value="" vertex="1">
+          <mxGeometry height="1" width="50" x="140" y="692" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" edge="1" parent="1" source="c36" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#2563EB;strokeWidth=2;" target="c37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=13;fontColor=#0F172A;" value="ลูกศรทึบ = REST API / Synchronous" vertex="1">
+          <mxGeometry height="26" width="220" x="205" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" parent="1" style="text;html=1;" value="" vertex="1">
+          <mxGeometry height="1" width="50" x="50" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" parent="1" style="text;html=1;" value="" vertex="1">
+          <mxGeometry height="1" width="50" x="140" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" edge="1" parent="1" source="c40" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#D97706;strokeWidth=2;" target="c41" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=13;fontColor=#0F172A;" value="ลูกศรประ = Event / Asynchronous" vertex="1">
+          <mxGeometry height="26" width="220" x="205" y="713" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="24" width="80" x="60" y="746" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=13;fontColor=#0F172A;" value="สี่เหลี่ยมมุมมน = Service" vertex="1">
+          <mxGeometry height="26" width="220" x="205" y="746" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=6;fillColor=#F1F5F9;strokeColor=#64748B;" value="" vertex="1">
+          <mxGeometry height="28" width="30" x="85" y="777" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=13;fontColor=#0F172A;" value="ทรงกระบอก = Database / Data Store" vertex="1">
+          <mxGeometry height="26" width="220" x="205" y="779" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;" value="" vertex="1">
+          <mxGeometry height="28" width="70" x="65" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=13;fontColor=#0F172A;" value="เมฆ = External System" vertex="1">
+          <mxGeometry height="26" width="220" x="205" y="812" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#FFFFFF;strokeColor=#64748B;" value="" vertex="1">
+          <mxGeometry height="24" width="80" x="60" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=13;fontColor=#0F172A;" value="เส้นประ (กรอบ) = ตัวอย่าง/ที่ว่าง" vertex="1">
+          <mxGeometry height="26" width="220" x="205" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--5" edge="1" parent="1" source="c11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2563EB;strokeWidth=2;fontSize=13;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="420" as="sourcePoint" />
+            <mxPoint x="570" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--4" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#3333FF;" value="&lt;code dir=&quot;ltr&quot;&gt;GET /menus&lt;/code&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="530" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--8" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#3333FF;" value="&lt;code dir=&quot;ltr&quot;&gt;POST /orders&lt;/code&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="840" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--9" edge="1" parent="1" source="c11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2563EB;strokeWidth=2;fontSize=13;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="c20" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4134" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="273.5" />
+              <mxPoint x="450" y="250" />
+              <mxPoint x="915" y="250" />
+            </Array>
+            <mxPoint x="450" y="380" as="sourcePoint" />
+            <mxPoint x="810" y="357" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--11" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#3333FF;" value="&lt;code dir=&quot;ltr&quot;&gt;POST /payments&lt;/code&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="1140" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--12" edge="1" parent="1" source="c20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2563EB;strokeWidth=2;fontSize=13;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c22" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.6328" as="geometry">
+            <mxPoint x="1030" y="299.25" as="sourcePoint" />
+            <mxPoint x="1255" y="367.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--14" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2563EB;strokeWidth=2;fontSize=13;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c26" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4722" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="442.5" />
+              <mxPoint x="460" y="500" />
+              <mxPoint x="915" y="500" />
+            </Array>
+            <mxPoint x="670" y="520" as="sourcePoint" />
+            <mxPoint x="720" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--15" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#3333FF;" value="&lt;font face=&quot;monospace&quot;&gt;จัดการเมนู&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="840" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--16" edge="1" parent="1" source="c13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2563EB;strokeWidth=2;fontSize=13;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.422;entryY=0.002;entryDx=0;entryDy=0;entryPerimeter=0;" target="c26" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0004" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="550" />
+              <mxPoint x="460" y="530" />
+              <mxPoint x="898.6" y="530" />
+            </Array>
+            <mxPoint x="760" y="610" as="sourcePoint" />
+            <mxPoint x="810" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--18" edge="1" parent="1" source="c22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2563EB;strokeWidth=2;fontSize=13;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c7" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.8113" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="460" />
+              <mxPoint x="1330" y="360" />
+            </Array>
+            <mxPoint x="1020" y="510" as="sourcePoint" />
+            <mxPoint x="1070" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--19" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#3333FF;" value="&lt;font face=&quot;monospace&quot;&gt;ชำระเงิน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="1330" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--20" edge="1" parent="1" source="c22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#D97706;strokeWidth=2;fontSize=13;fontColor=#B45309;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="c20" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0033" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="460" />
+              <mxPoint x="1010" y="370" />
+              <mxPoint x="915" y="370" />
+            </Array>
+            <mxPoint x="1010" y="550" as="sourcePoint" />
+            <mxPoint x="1060" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--21" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#D97706;strokeWidth=2;fontSize=13;fontColor=#B45309;labelBackgroundColor=#FFFFFF;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="480" />
+              <mxPoint x="615" y="480" />
+            </Array>
+            <mxPoint x="1010" y="460" as="sourcePoint" />
+            <mxPoint x="1030" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--22" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#CC6600;rotation=0;" value="&lt;font face=&quot;monospace&quot;&gt;PaymentCompleted&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="1010" y="437" as="geometry" />
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--24" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#CC6600;rotation=0;" value="&lt;font face=&quot;monospace&quot;&gt;OrderPlaced&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="630" y="474" as="geometry" />
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--26" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2563EB;strokeWidth=2;fontSize=13;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.097;entryY=0.992;entryDx=0;entryDy=0;entryPerimeter=0;" target="c20" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0008" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="407.5" />
+              <mxPoint x="500" y="460" />
+              <mxPoint x="830.4" y="460" />
+            </Array>
+            <mxPoint x="510" y="450" as="sourcePoint" />
+            <mxPoint x="560" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--28" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#3333FF;" value="&lt;code dir=&quot;ltr&quot;&gt;GET /orders&amp;nbsp;&lt;/code&gt;ดูรายการคำสั่งซื้อ ,&lt;div&gt;&lt;code dir=&quot;ltr&quot;&gt;PATCH /orders/{id}/status&lt;/code&gt; — อัปเดตสถานะคำสั่งซื้อ&lt;/div&gt;" vertex="1">
+          <mxGeometry height="26" width="260" x="530" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--30" edge="1" parent="1" source="c26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2563EB;strokeWidth=2;fontSize=13;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="c18" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2751" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="600" />
+              <mxPoint x="800" y="318" />
+            </Array>
+            <mxPoint x="1100" y="710" as="sourcePoint" />
+            <mxPoint x="1150" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HOgNnnfBiAzP7YF7Kn4--31" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#3333FF;rotation=90;" value="&lt;code dir=&quot;ltr&quot;&gt;PUT /menus/{id}&amp;nbsp;&lt;/code&gt;&lt;div&gt;&lt;code dir=&quot;ltr&quot;&gt;แก้ไขเมนูหรือราคา&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="677" y="423" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
